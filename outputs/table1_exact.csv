@@ -1,0 +1,6 @@
+case,L,h,k,half_width,stacked_margin,stacked_inside,residual_margin,residual_inside,raw_margin,raw_inside
+Four columns,0,0,4,0.2347,0.07,False,0.0816,False,0.3,True
+"Four columns, E mean shifted",4,0,4,0.2347,0.3534,True,0.0816,False,0.3,True
+"Four columns, E variance raised",0,4,4,0.2347,0.3501,True,0.4082,True,0.3,True
+First three columns,0,0,3,0.2347,0.0808,False,0.1,False,0.3,True
+First two columns,0,0,2,0.2347,0.099,False,0.1414,False,0.3,True

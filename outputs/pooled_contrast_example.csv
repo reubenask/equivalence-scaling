@@ -1,0 +1,3 @@
+n,dbar,s_res,t_sqrt,criterion,equivalent
+200,0.05,1.0,0.1647,0.2147,False
+200,0.05,2.0,0.1647,0.1897,True

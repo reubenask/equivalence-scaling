@@ -1,0 +1,5 @@
+,standardised_difference
+raw_reference (SD of B),0.3
+d_z (SD of A - B),0.1342
+d_av (mean of SDs),0.2
+sqrt of mean variance,0.1897

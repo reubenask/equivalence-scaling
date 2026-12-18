@@ -1,0 +1,4 @@
+case,reference_margin,d_z_margin,d_av_margin,reference_inside,d_z_inside,d_av_inside
+No change,0.1,0.2,0.1,False,False,False
+E mean shifted (L = 4),0.1,0.2,0.1,False,False,False
+E variance raised (h = 4),0.1,0.2,0.1,False,False,False
