@@ -40,3 +40,5 @@ Use `A B --raw 0.30` after each input path to reproduce the linked outputs.
 | [Reversal in one subset](inputs/example_reversal_subset.csv) | [The stacked decision differs in one of 16 subsets.](expected_outputs/example_reversal_subset.txt) Removing one condition at a time misses it. |
 
 A failure to establish equivalence does not establish a difference. The tutorial discusses the limits of using estimated margins for population inference.
+
+The [additional examples](../README.md#can-a-smaller-change-reverse-the-decision) use the same diagnostic with a half-SD shift and independent activity measurements. The companion script prepares both inputs in memory.
